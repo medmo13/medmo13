@@ -18,6 +18,6 @@ My work combines **first-principles materials modeling**, **relativistic & multi
 | [**msspec_fast_SE_gpu**](https://github.com/medmo13/msspec_fast_SE_gpu) | GPU & OpenMP accelerated MsSpec with factorised Rehr–Albers edge-DP PED and hybrid PHAGEN solver | Fortran / CUDA |
 | [**msspec_fast_phagen**](https://github.com/medmo13/msspec_fast_phagen) | OpenMP & CUDA accelerated PHAGEN muffin-tin potential and scattering *T*-matrix solver for MsSpec | Fortran / CUDA |
 | [**msspec-gpu-gmres**](https://github.com/medmo13/msspec-gpu-gmres) | GPU matrix-free defect-corrected restarted GMRES solver for multiple-scattering PED in MsSpec | Fortran / CUDA |
-| [**driftjax**](https://github.com/medmo13/driftjax) | Differentiable 1-D drift–diffusion–Poisson photovoltaic simulator | Python / JAX |
+| [**msspec-gpu-solvers**](https://github.com/medmo13/msspec-gpu-solvers) | Mixed-precision GPU solvers (FP16/INT8 LU, MAGMA, cuSOLVER) for dense multiple-scattering systems in MsSpec | Python / CUDA |
 
-Other public research releases: [`msspec-gpu-solvers`](https://github.com/medmo13/msspec-gpu-solvers) · [`msspec-gmres-ped`](https://github.com/medmo13/msspec-gmres-ped) · [`msspec_DS`](https://github.com/medmo13/msspec_DS) · [`holomorphic-kan`](https://github.com/medmo13/holomorphic-kan)
+Other public research releases: [`msspec-gmres-ped`](https://github.com/medmo13/msspec-gmres-ped) · [`msspec_DS`](https://github.com/medmo13/msspec_DS) · [`holomorphic-kan`](https://github.com/medmo13/holomorphic-kan)

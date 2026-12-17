@@ -1,6 +1,6 @@
-# Mohammed Benaissa, Ph.D.
+# Mohammed Benaissa
 
-**Postdoctoral Researcher in Computational Physics & Materials Science**
+**Computational Researcher in Physics & Materials Science**
 Research Center on Semiconductor Technology for Energetics (CRTSE), Algeria · Formerly Research Assistant at the University of Rennes, France.
 
 My work combines **first-principles materials modeling**, **relativistic & multiple-scattering electron/X-ray spectroscopies** (PED, XPD, XAS), **GPU/HPC numerical linear algebra**, and **scientific machine learning**.
